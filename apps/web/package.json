@@ -14,7 +14,7 @@
     "e2e:manual-smoke": "node ./e2e/scripts/run-playwright-manual-smoke.mjs"
   },
   "dependencies": {
-    "@hocuspocus/provider": "^2.15.0",
+    "@hocuspocus/provider": "^3.4.4",
     "@next/env": "16.1.6",
     "@tiptap/core": "^2.10.0",
     "@sustainability/shared-types": "workspace:*",
